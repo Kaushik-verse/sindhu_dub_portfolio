@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chunduri Sindhu — Voice &amp; Dubbing Artist</title>
+  <meta name="description"
+    content="Chunduri Sindhu — Voice and dubbing artist. Fluent in multilingual dubbing, Indian and British English narration.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+  <!-- grain + vignette overlay -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <!-- custom cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- preloader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <svg class="loader-mic" width="44" height="64" viewBox="0 0 44 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="12" y="1" width="20" height="36" rx="10" stroke="currentColor" stroke-width="1.4" />
+        <path d="M4 26C4 39.2548 12.9543 50 24 50" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        <path d="M40 26C40 39.2548 31.0457 50 20 50" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+          style="opacity:0" />
+        <path d="M22 50V60" stroke="currentColor" stroke-width="1.4" />
+        <path d="M12 63H32" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+      </svg>
+      <p class="loader-text"><span>REC</span><span class="loader-dot">●</span><span class="loader-count">00:00</span>
+      </p>
+    </div>
+  </div>
+
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="nav-logo">Sindhu<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <div class="nav-links-inner">
+        <a href="#about" data-cursor="link">About</a>
+        <a href="#reel" data-cursor="link">Work</a>
+        <a href="#process" data-cursor="link">Process</a>
+        <a href="#services" data-cursor="link">Services</a>
+        <a href="#contact" data-cursor="link">Contact</a>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <button class="mute-btn" aria-label="Toggle Sound">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+          <path class="wave-outer" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          <path class="wave-inner" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        </svg>
+      </button>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+      <span class="burger-text"></span>
+    </button>
+  </header>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/A_Slow_Unfolding.mp3" type="audio/mpeg">
+  </audio>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero hero-centered" id="hero">
+      <div class="hero-content">
+        <div class="hero-icon reveal-up">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--parchment-dim)" stroke-width="1">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+            <line x1="8" y1="23" x2="16" y2="23"></line>
+          </svg>
+        </div>
+        <p class="hero-sub reveal-up">
+          A voice that moves between languages without losing a single thread of feeling.<br><br>
+          Fluent in <em>English</em> (Indian &amp; British), and trained to dub into any language a project needs.
+        </p>
+      </div>
+
+      <div class="hero-huge-text reveal-up">
+        <span>SINDHU</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>ANY LANGUAGE</span><span class="dot">✦</span>
+        <span>MULTILINGUAL DUBBING</span><span class="dot">✦</span>
+        <span>INDIAN ENGLISH</span><span class="dot">✦</span>
+        <span>BRITISH ENGLISH</span><span class="dot">✦</span>
+        <span>NARRATION</span><span class="dot">✦</span>
+        <span>COMMERCIALS</span><span class="dot">✦</span>
+        <span>CHARACTER VOICES</span><span class="dot">✦</span>
+        <span>PODCASTS</span><span class="dot">✦</span>
+        <span>ANY LANGUAGE</span><span class="dot">✦</span>
+        <span>MULTILINGUAL DUBBING</span><span class="dot">✦</span>
+        <span>INDIAN ENGLISH</span><span class="dot">✦</span>
+        <span>BRITISH ENGLISH</span><span class="dot">✦</span>
+        <span>NARRATION</span><span class="dot">✦</span>
+        <span>COMMERCIALS</span><span class="dot">✦</span>
+        <span>CHARACTER VOICES</span><span class="dot">✦</span>
+        <span>PODCASTS</span><span class="dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="section-head">
+        <h2 class="section-title reveal-up">A new voice, <br>trained by a lifetime of listening.</h2>
+      </div>
+
+      <div class="about-grid about-grid-solo">
+        <div class="about-copy">
+          <p class="reveal-up">
+            Sindhu is early in her voice career — and that is precisely what makes her
+            exciting. Her first recorded work, a spoken-word podcast episode titled
+            <em>“School Girl Things,”</em> released on Spotify in 2022, already shows what
+            people notice first about her voice: it's unhurried, warm, and completely
+            unforced.
+          </p>
+          <p class="reveal-up">
+            Her English carries a natural Indian
+            cadence that shifts comfortably into a softer British register when a
+            script calls for it. Her ear for language doesn't stop there — she picks up
+            rhythm, tone and pronunciation fast, which means she can dub into any
+            language a project needs, not just the ones she was raised speaking.
+            She's currently building a dedicated demo reel and taking on early
+            dubbing and narration work.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat reveal-up">
+              <span class="stat-label">Languages</span>
+              <span class="stat-value">Multilingual</span>
+            </div>
+            <div class="stat reveal-up">
+              <span class="stat-label">Dubs fluently in</span>
+              <span class="stat-value">Any language</span>
+            </div>
+            <div class="stat reveal-up">
+              <span class="stat-label">English accents</span>
+              <span class="stat-value">Indian &amp; British</span>
+            </div>
+            <div class="stat reveal-up">
+              <span class="stat-label">First release</span>
+              <span class="stat-value">Spotify, 2022</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REEL / DEMOS -->
+    <section class="reel section" id="reel">
+      <div class="section-head">
+        <h2 class="section-title reveal-up">Press play.<br>Judge the voice, not the résumé.</h2>
+        <p class="section-note reveal-up">Three ways to hear her — a real release, and two fresh studio samples.</p>
+      </div>
+
+      <div class="reel-list">
+
+        <!-- Featured Spotify release -->
+        <article class="reel-item reel-featured reveal-up">
+          <div class="reel-item-head">
+            <span class="reel-tag">Featured Release</span>
+            <span class="reel-meta">Spotify · Swarnandhrians · 2022</span>
+          </div>
+          <h3 class="reel-title">“School Girl Things”</h3>
+          <p class="reel-desc">Sindhu's first public spoken-word piece — an intimate, story-told-out-loud episode that
+            first put her voice on record.</p>
+          <div class="reel-embed">
+            <iframe style="border-radius:4px"
+              src="https://open.spotify.com/embed/episode/28nZYGIao5CrMjmTLFXtVq?utm_source=generator&theme=0"
+              width="100%" height="152" frameBorder="0" allowfullscreen=""
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"
+              title="School Girl Things — Spotify player"></iframe>
+          </div>
+        </article>
+
+        <!-- Sample player 1 -->
+        <article class="reel-item reveal-up" data-player>
+          <div class="reel-item-head">
+            <span class="reel-tag">Studio Sample</span>
+            <span class="reel-meta">Narration</span>
+          </div>
+          <h3 class="reel-title">Narration &amp; Storytelling</h3>
+          <p class="reel-desc">A calm, clear read built for audiobooks, documentaries and long-form narration.</p>
+          <div class="audio-player">
+            <button class="play-btn" data-play aria-label="Play sample">
+              <svg class="icon-play" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" hidden>
+                <path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor" />
+              </svg>
+            </button>
+            <div class="audio-body">
+              <canvas class="audio-wave" data-wave></canvas>
+              <div class="audio-time"><span data-current>0:00</span><span class="audio-total" data-total>0:00</span>
+              </div>
+            </div>
+            <audio preload="metadata" data-src="assets/audio/story.m4a"></audio>
+          </div>
+        </article>
+
+        <!-- Sample player 2 -->
+        <article class="reel-item reveal-up" data-player>
+          <div class="reel-item-head">
+            <span class="reel-tag">Studio Sample</span>
+            <span class="reel-meta">Commercial</span>
+          </div>
+          <h3 class="reel-title">Commercial &amp; Brand Voice</h3>
+          <p class="reel-desc">Bright, persuasive, and quick on the turnaround — for ads, promos and product films.</p>
+          <div class="audio-player">
+            <button class="play-btn" data-play aria-label="Play sample">
+              <svg class="icon-play" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" hidden>
+                <path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor" />
+              </svg>
+            </button>
+            <div class="audio-body">
+              <canvas class="audio-wave" data-wave></canvas>
+              <div class="audio-time"><span data-current>0:00</span><span class="audio-total" data-total>0:00</span>
+              </div>
+            </div>
+            <audio preload="metadata" data-src="assets/audio/commercial.m4a"></audio>
+          </div>
+        </article>
+
+        <!-- Sample player 3 -->
+        <article class="reel-item reveal-up" data-player>
+          <div class="reel-item-head">
+            <span class="reel-tag">Studio Sample</span>
+            <span class="reel-meta">Character / Dubbing</span>
+          </div>
+          <h3 class="reel-title">Character &amp; Dubbing</h3>
+          <p class="reel-desc">Range across emotion and age — built for dubbing, anime and animated characters.</p>
+          <div class="audio-player">
+            <button class="play-btn" data-play aria-label="Play sample">
+              <svg class="icon-play" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" hidden>
+                <path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor" />
+              </svg>
+            </button>
+            <div class="audio-body">
+              <canvas class="audio-wave" data-wave></canvas>
+              <div class="audio-time"><span data-current>0:00</span><span class="audio-total" data-total>0:00</span>
+              </div>
+            </div>
+            <audio preload="metadata" data-src="assets/audio/charater.m4a"></audio>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+      <div class="section-head">
+        <h2 class="section-title reveal-up">What she can voice</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal-up">
+          <span class="service-index">01</span>
+          <h3>Multilingual Dubbing</h3>
+          <p>Films, series and reels dubbed into any language — with natural lip-timing and emotional accuracy.</p>
+        </div>
+        <div class="service-card reveal-up">
+          <span class="service-index">02</span>
+          <h3>Narration &amp; Audiobooks</h3>
+          <p>Long-form reads that hold attention — documentaries, e-learning and full audiobooks.</p>
+        </div>
+        <div class="service-card reveal-up">
+          <span class="service-index">03</span>
+          <h3>Commercials &amp; Ads</h3>
+          <p>Bright, brand-ready reads in Indian or British English for TV, radio and digital.</p>
+        </div>
+        <div class="service-card reveal-up">
+          <span class="service-index">04</span>
+          <h3>Character &amp; Anime Voices</h3>
+          <p>Expressive range for animation, games and anime dubbing across ages and moods.</p>
+        </div>
+        <div class="service-card reveal-up">
+          <span class="service-index">05</span>
+          <h3>Global Voice Work</h3>
+          <p>Authentic delivery for global brands, narration and storytelling in any language.</p>
+        </div>
+        <div class="service-card reveal-up">
+          <span class="service-index">06</span>
+          <h3>Podcasts &amp; Interviews</h3>
+          <p>Conversational, easy-listening tone for hosting, features and guest reads.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process section" id="process">
+      <div class="section-head">
+        <h2 class="section-title reveal-up">How a project comes together</h2>
+      </div>
+
+      <div class="process-list">
+        <div class="process-step reveal-up">
+          <span class="process-num">01</span>
+          <div class="process-copy">
+            <h3>Send the script</h3>
+            <p>Share your script, brief, or reference clip — language, tone, and where it's headed.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="process-num">02</span>
+          <div class="process-copy">
+            <h3>Sindhu records</h3>
+            <p>She records clean studio takes in any required language, with alt reads where useful.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="process-num">03</span>
+          <div class="process-copy">
+            <h3>You get final files</h3>
+            <p>Mastered, correctly-named audio files delivered fast, with revisions until it fits.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-glow" aria-hidden="true"></div>
+
+    <div class="footer-top">
+      <h2 class="footer-cta">
+        <span class="reveal-up">Let's give your</span>
+        <span class="reveal-up">story a voice<span class="footer-arrow">→</span></span>
+      </h2>
+      <a href="mailto:saisindhuchunduri@gmail.com" class="footer-mail"
+        data-cursor="link">saisindhuchunduri@gmail.com</a>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="footer-label">Navigation</span>
+        <a href="#about">About →</a>
+        <a href="#reel">Reel →</a>
+        <a href="#services">Services →</a>
+        <a href="#contact">Contact →</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label">Based in</span>
+        <p class="footer-text">India<br>Working worldwide</p>
+        <span class="footer-clock" id="footerClock">--:--:-- IST</span>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label">Email</span>
+        <a href="mailto:saisindhuchunduri@gmail.com">saisindhuchunduri@gmail.com ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <button class="back-top" id="backTop" data-cursor="link">Back to top ↑</button>
+      <span class="footer-copy">© 2026 Chunduri Sindhu — Voice &amp; Dubbing Artist</span>
+      <span class="footer-tag">『 Every language, one true voice. 』</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
